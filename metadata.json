@@ -1,0 +1,7 @@
+{
+  "name": "Clarity: AI Food Co-pilot",
+  "description": "An AI-native experience that translates complex food ingredient labels into simple, actionable human insights at the moment of decision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
